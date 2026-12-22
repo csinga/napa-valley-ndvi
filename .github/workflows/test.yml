@@ -1,0 +1,14 @@
+name: Check example
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: python3 ndvi.py example.json -o check.json
+      - run: diff -u result.json check.json

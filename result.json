@@ -1,0 +1,22 @@
+{
+  "classes": [
+    [
+      "dense",
+      "water",
+      "barren or fallow"
+    ],
+    [
+      "moderate",
+      "sparse",
+      null
+    ]
+  ],
+  "masked": 1,
+  "area_ha": {
+    "water": 0.09,
+    "barren or fallow": 0.09,
+    "sparse": 0.09,
+    "moderate": 0.09,
+    "dense": 0.09
+  }
+}
