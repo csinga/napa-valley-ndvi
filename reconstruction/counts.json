@@ -1,0 +1,8 @@
+{
+  "source_records": 67555,
+  "polygon_parts": 67598,
+  "below_minimum_area": 276,
+  "outside_model_bounds": 12393,
+  "short_exterior_ring": 0,
+  "retained_polygons": 54929
+}
